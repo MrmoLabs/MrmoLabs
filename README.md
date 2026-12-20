@@ -1,114 +1,62 @@
-<p align="center">
-  <img src="./assets/header.svg" alt="MrmoLabs — AI Product and Interaction Engineer" width="100%" />
-</p>
+<img src="./assets/mrmo-labs-banner.jpg" alt="MRMO LABS" width="100%" />
 
-<p align="center">
-  <strong>Building AI-powered tools and interaction systems that turn complex workflows into practical products.</strong><br />
-  <sub>探索人与 AI 的交互方式，并把复杂工作流做成真正可用的产品。</sub>
-</p>
+# AI product & interaction engineering
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AI_Workflows-111827?style=for-the-badge&amp;logo=openai&amp;logoColor=7DE3FF" alt="AI Workflows" />
-  <img src="https://img.shields.io/badge/Python-111827?style=for-the-badge&amp;logo=python&amp;logoColor=7DE3FF" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-111827?style=for-the-badge&amp;logo=fastapi&amp;logoColor=7DE3FF" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Desktop_Apps-111827?style=for-the-badge&amp;logo=electron&amp;logoColor=7DE3FF" alt="Desktop Apps" />
-</p>
+I build visual tools for assembling binary protocols, connecting reading notes, and branching AI conversations.
 
-<p align="center">
-  <code>AI INTERACTION</code>&nbsp;&nbsp;·&nbsp;&nbsp;<code>PRODUCT ENGINEERING</code>&nbsp;&nbsp;·&nbsp;&nbsp;<code>SYSTEMS THINKING</code>
-</p>
+我做可视化工作流工具，涵盖二进制协议编排、阅读笔记溯源和 AI 对话分支。
 
-## Current Focus
+## Selected work
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>◇ AI Interaction</h3>
-      <p>Exploring how people communicate, collaborate, and build with AI through conversations, intelligent workflows, and responsive interfaces.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>⚙ Product Engineering</h3>
-      <p>Turning ideas and user needs into prototypes, local-first tools, desktop applications, and products that can be tested in the real world.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>◫ Systems Thinking</h3>
-      <p>Connecting interaction, architecture, delivery, and product decisions so the complete system remains useful, understandable, and maintainable.</p>
-    </td>
-  </tr>
-</table>
+### [YoRHa-HexFlow](https://github.com/MrmoLabs/YoRHa-HexFlow) · Build binary protocol frames
 
-```text
-MRMO LABS / AI PRODUCT LOOP
+Assemble hex instructions from visual blocks, define frame fields, and preview calculated values before exporting assembled data.
 
-01  Understand the human intent and workflow
-02  Design the AI interaction and product system
-03  Prototype, observe, ship, and iterate
-```
+<details>
+<summary>View protocol editor screenshot</summary>
 
-## Live Telemetry
+![YoRHa-HexFlow instruction processing workspace with block-based protocol editing](https://raw.githubusercontent.com/MrmoLabs/YoRHa-HexFlow/master/docs/images/screenshot_processing.png)
 
-<p align="center">
-  <a href="https://github.com/MrmoLabs">
-    <img height="190" src="https://streak-stats.demolab.com?user=MrmoLabs&amp;background=0B0F14&amp;border=1E3A4A&amp;stroke=1E3A4A&amp;ring=7DE3FF&amp;fire=38BDF8&amp;currStreakNum=F1F5F9&amp;sideNums=F1F5F9&amp;currStreakLabel=7DE3FF&amp;sideLabels=94A3B8&amp;dates=64748B&amp;border_radius=10" alt="MrmoLabs contribution streak" />
-  </a>
-</p>
+</details>
 
-<sub>Live cards summarize public GitHub activity. Repository languages describe these projects, not the full scope of my professional background.</sub>
+### [InkSight](https://github.com/MrmoLabs/InkSight) · Connect notes to the source
 
-## Selected Work
+Turn PDF, EPUB, and Markdown highlights into linked notes and mind maps, and jump back to the passage behind an idea.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/MrmoLabs/InkSight">InkSight</a></h3>
-      <p>A modern reading and knowledge workspace that brings deep reading, mind mapping, and visual knowledge management together.</p>
-      <p><code>Electron</code> <code>React</code> <code>Knowledge Tools</code></p>
-      <a href="https://github.com/MrmoLabs/InkSight">VIEW PROJECT →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/MrmoLabs/YoRHa-HexFlow">YoRHa-HexFlow</a></h3>
-      <p>A visual hexadecimal instruction orchestrator for binary protocol design, presented through a distinctive industrial interface.</p>
-      <p><code>React</code> <code>FastAPI</code> <code>Protocol Design</code></p>
-      <a href="https://github.com/MrmoLabs/YoRHa-HexFlow">VIEW PROJECT →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/MrmoLabs/rogue-station">rogue-station</a></h3>
-      <p>A cinematic 3D satellite visualization and inspection platform with a futuristic industrial visual system.</p>
-      <p><code>React</code> <code>Three.js</code> <code>GSAP</code></p>
-      <a href="https://github.com/MrmoLabs/rogue-station">VIEW PROJECT →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Current Experiments</h3>
-      <p>Local-first software, intelligent desktop workflows, visual programming, and AI-assisted product development.</p>
-      <p><code>Desktop</code> <code>Visualization</code> <code>AI Workflows</code></p>
-      <strong>STATUS: BUILDING</strong>
-    </td>
-  </tr>
-</table>
+<details>
+<summary>View reading workspace screenshot</summary>
 
-## Capability Matrix
+![InkSight reading workspace with a document, annotation tools, and a mind map](https://raw.githubusercontent.com/MrmoLabs/InkSight/main/docs/images/workspace-overview.png)
 
-| Domain | Experience and tools |
-| :-- | :-- |
-| **AI Interaction** | Conversational flows · Human-in-the-loop systems · Intelligent workflows · Interaction feedback |
-| **Product Engineering** | Prototyping · Python · FastAPI · Electron · Desktop and local-first tools |
-| **Product Practice** | User needs · Requirements · Prioritization · Validation · Iteration |
-| **Foundations** | Java and Spring Boot backend development · Project delivery · Product management |
+</details>
 
-## Contribution Circuit
+### [ThreadMap](https://github.com/MrmoLabs/dsh-threadmap) · Branch an AI conversation
+
+Branch from any turn in DeepSeek Harness and switch between lines of inquiry.
+
+<details>
+<summary>Desktop screenshot and setup</summary>
+
+[Windows installation and compatibility](https://github.com/MrmoLabs/dsh-threadmap/blob/main/DESKTOP.md)
+
+![ThreadMap in DeepSeek Harness Desktop, with the conversation beside its branch tree](https://raw.githubusercontent.com/MrmoLabs/dsh-threadmap/main/docs/screenshots/threadmap-desktop.png)
+
+</details>
+
+## More projects
+
+- **DeepSeek Harness extensions** · [dsh-mermaid](https://github.com/MrmoLabs/dsh-mermaid) for interactive diagrams and [dsh-yorha-ui](https://github.com/MrmoLabs/dsh-yorha-ui) for an industrial terminal theme.
+- **[BTranslateVideo](https://github.com/MrmoLabs/BTranslateVideo)** · Translate and dub videos locally with editable subtitles and reusable character voices.
+- **[Orbital Deck](https://github.com/MrmoLabs/orbital-deck)** · Inspect 3D satellites and their subsystems in a WebGL workspace.
+
+[Browse all repositories](https://github.com/MrmoLabs?tab=repositories)
+
+<details>
+<summary>GitHub contribution animation</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MrmoLabs/MrmoLabs/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MrmoLabs/MrmoLabs/output/github-contribution-grid-snake.svg" />
-  <img width="100%" alt="Animated contribution grid" src="https://raw.githubusercontent.com/MrmoLabs/MrmoLabs/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/MrmoLabs/MrmoLabs/output/github-contribution-grid-snake.svg" alt="Animated grid of public GitHub contributions" width="100%" />
 </picture>
 
----
-
-<p align="center">
-  <strong>MRMO LABS</strong><br />
-  <code>BUILD · SHIP · ITERATE</code><br /><br />
-  <sub>Open to thoughtful feedback, technical discussion, and collaboration through the relevant project repositories.</sub>
-</p>
+</details>
